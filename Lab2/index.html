@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Account</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Create Account</h2>
+
+    <form>
+
+        <div class="row">
+            <div class="field">
+                <label>First Name</label>
+                <input type="text" placeholder="Enter First Name">
+            </div>
+
+            <div class="field">
+                <label>Last Name</label>
+                <input type="text" placeholder="Enter Last Name">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field full">
+                <label>Email</label>
+                <input type="email" placeholder="Enter Email">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <label>Password</label>
+                <input type="password" placeholder="Enter Password">
+            </div>
+
+            <div class="field">
+                <label>Confirm Password</label>
+                <input type="password" placeholder="Confirm Password">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <label>Gender</label>
+                <div class="options">
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Hobbies</label>
+                <div class="options">
+                    <input type="checkbox"> Music
+                    <input type="checkbox"> Reading
+                    <input type="checkbox"> Travel
+                    <input type="checkbox"> Sports
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <label>Source of Income</label>
+                <select>
+                    <option>Employed</option>
+                    <option>Business</option>
+                    <option>Student</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Income</label>
+                <input type="range" min="0" max="100000">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <label>Upload Profile Picture</label>
+                <input type="file">
+            </div>
+
+            <div class="field">
+                <label>Age</label>
+                <input type="number" value="18">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field full">
+                <label>Bio</label>
+                <textarea rows="4"></textarea>
+            </div>
+        </div>
+
+        <div class="button">
+            <button type="submit">Create</button>
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>
