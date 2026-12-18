@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: black;
+        }
+
+        .login-box {
+            width: 400px;
+            padding: 35px;
+            border: transparent;
+            border-radius: 18px;
+            background:
+                linear-gradient(white, white) padding-box,
+                linear-gradient(135deg, #9b20ff, #00c6e8) border-box;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 30px;
+            color: #222;
+        }
+
+        .input-box {
+            margin-bottom: 22px;
+        }
+
+        .input-box label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .input-box input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            outline: none;
+            font-size: 14px;
+        }
+
+        .input-box i {
+            margin-right: 8px;
+        }
+
+        .forgot {
+            text-align: right;
+            margin-top: -10px;
+            margin-bottom: 25px;
+        }
+
+        .forgot a {
+            color: #7625c9;
+            text-decoration: none;
+            font-size: 13px;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 13px;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(to right, #00c6e8, #a000d5);
+            color: white;
+            font-size: 17px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .login-btn:hover {
+            opacity: 0.85;
+        }
+
+        .or {
+            display: flex;
+            align-items: center;
+            margin: 30px 0 20px;
+            color: #555;
+            font-size: 14px;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .or::before,
+        .or::after {
+            content: "";
+            height: 1px;
+            background: #ccc;
+            flex: 1;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 25px 0 35px;
+        }
+
+        .social-icons a {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            color: white;
+            font-size: 25px;
+            text-decoration: none;
+        }
+
+        .instagram {
+            background: linear-gradient(45deg, #ffb13d, #e1306c, #833ab4);
+        }
+
+        .facebook {
+            background: #1877f2;
+        }
+
+        .duolingo {
+            background: #58cc02;
+            font-size: 27px !important;
+        }
+
+        .signup {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .signup a {
+            color: #6425b5;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-box">
+
+        <h2>Login</h2>
+
+        <form>
+
+            <div class="input-box">
+                <label>Username</label>
+                <input type="text" placeholder="&#xf007;  Type your username" required>
+            </div>
+
+            <div class="input-box">
+                <label>Password</label>
+                <input type="password" placeholder="&#xf023;  Type your password" required>
+            </div>
+
+            <div class="forgot">
+                <a href="#">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="login-btn">LOGIN</button>
+
+        </form>
+
+        <div class="or">
+            Or sign up using
+        </div>
+
+        <div class="social-icons">
+
+            <!-- Instagram -->
+            <a href="#" class="instagram">
+                <i class="fa fa-instagram"></i>
+            </a>
+
+            <!-- Facebook -->
+            <a href="#" class="facebook">
+                <i class="fa fa-facebook"></i>
+            </a>
+
+            <!-- Duolingo -->
+            <a href="#" class="duolingo">
+                🦉
+            </a>
+
+        </div>
+
+        <div class="or">
+            Or Sign Up Using
+        </div>
+
+        <div class="signup">
+            <a href="#">SIGN UP</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
